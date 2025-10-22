@@ -1,7 +1,7 @@
 - Hi, I’m @K2Kuncha
 - I’m interested in Decoding Biology by Coding
 - I’m an R programmer
-- Happy to collaborate on Projectis in Bioinformatics and Genomeics
+- Happy to collaborate with projectis in Bioinformatics and Genomeics
 
 <!---
 K2Kuncha/K2Kuncha is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
