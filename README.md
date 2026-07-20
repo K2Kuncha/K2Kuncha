@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Kuncha Shashidhar
+# Hello, I'm Kuncha Shashidhar
 
 I am a Ph.D. Candidate in Genetics & Developmental Biology and a Bioinformatician with an MSc in Human Disease Genetics. My research leverages *Drosophila* models to investigate the transcriptomic and genetic mechanisms underlying pericardial disorders. I specialize in integrating experimental molecular biology with computational genomics to design highly effective analysis pipelines.
 
