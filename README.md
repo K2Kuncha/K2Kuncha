@@ -17,5 +17,9 @@ I am a Ph.D. Candidate in Genetics & Developmental Biology and a Bioinformaticia
 | **NGS Preprocessing** | `ShortRead`, `dada2`, `seqTools` |
 | **Data Mining & Stats** | `ggplot2`, `pastecs`, `psych` |
 
+### 📂 Featured Work
+- [Fly RNA-seq: edgeR vs DESeq2](https://github.com/K2Kuncha/drosophila-rnaseq-de)
+- [Paired-end RNA-seq preprocessing](https://github.com/K2Kuncha/NGS-Raw-Data-QC-Pipeline)
+
 📫 **Reach me at:** * 🔗 [LinkedIn](https://www.linkedin.com/in/kunchashashidhar)
 * ✉️ shathakuncha@gmail.com
