@@ -20,6 +20,7 @@ I am a Ph.D. Candidate in Genetics & Developmental Biology and a Bioinformaticia
 ### 📂 Featured Work
 - [Fly RNA-seq: edgeR vs DESeq2](https://github.com/K2Kuncha/drosophila-rnaseq-de)
 - [Paired-end RNA-seq preprocessing](https://github.com/K2Kuncha/NGS-Raw-Data-QC-Pipeline)
+- [fly-to-human-comparative-genomics] (https://github.com/K2Kuncha/fly-to-human-comparative-genomics)
 
 📫 **Reach me at:** * 🔗 [LinkedIn](https://www.linkedin.com/in/kunchashashidhar)
 * ✉️ shathakuncha@gmail.com
